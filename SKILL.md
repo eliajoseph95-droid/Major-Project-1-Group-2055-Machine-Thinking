@@ -1,7 +1,7 @@
 ---
 name: src
 description: Use this skill for querying the prosthetic finger knowledge graph with five-level machine-thinking explanations, especially for backward diagnosis, forward prediction, multi-hop reasoning, and outcome-targeted forward adjustment
-version: 1.0
+version: 3.0
 ---
 
 # Prosthetic Finger Machine Thinking Skill
